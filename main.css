@@ -1,0 +1,67 @@
+/* Primer css */
+/*al principio van los estilos por default*/
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@200..800&display=swap");
+html {
+  scroll-behavior: smooth; /*hace que el scrolling sea mas suave*/
+  font-family: "Manrope", sans-serif;
+  background-color: azure;
+}
+
+button,
+a {
+  cursor: pointer; /*cambia el cursor a una mano al pasar  sobre botones y enlaces*/
+  left: 20;
+}
+
+/*Tipos de selectores*/
+/*Selector de etiquetas*/
+h1 {
+  /*Propiedad valor*/
+
+  color: black; /*color de la letra*/
+}
+/*Selector de clase*/
+.parrafo {
+  background-color: wheat;
+}
+/*Selector de id*/
+/* para definir de un id si se utliza el simbolo de numeral antes del nombre del id */
+
+#titulo {
+  font-size: 30px; /* tamaño de la letra*/
+}
+/*mode de caja */
+/* el modelo de caja se compone de 4 partes:contenido, padding, borde y margen*/
+/*contenido*/
+.contenedor-foto {
+  padding: 1px; /* espacio entre el comtenido y el borde*/
+  border: 4px solid black; /*borde de la caja */
+  margin: 10px; /*espacio entre la caja y los elementos adyacentes*/
+}
+.tamaño-foto {
+  width: 10px;
+  height: auto;
+}
+/*flex*/
+.contenedor-flex {
+  display: flex; /*activa el modelo de flexbox*/
+  justify-content: space-between
+  
+  ;
+  gap: 15px;
+}
+
+.contenedor-flex2 {
+  display: flex;
+  justify-content: space-around;
+  gap: 15px;
+  padding: 1px; /* espacio entre el comtenido y el borde*/
+  border: 2px solid rgb(0, 0, 0); /*borde de la caja */
+}
+
+li {
+  list-style: none; /*tipo de viñeta*/
+}
+img {
+  width: 200px;
+}
